@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GitHub Profile Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>GitHub Finder</h1>
+      <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">☀️ Light Mode</button>
+    </header>
+
+    <form id="search-form" class="search-box">
+      <input 
+        type="text" 
+        id="username-input" 
+        placeholder="Enter GitHub username (e.g. bhupendrasinghcharan228)..." 
+        required 
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <p id="status-msg" class="status-msg"></p>
+
+    <main id="profile-card" class="profile-card hidden">
+      <div class="profile-top">
+        <img id="avatar" src="" alt="User Avatar" />
+        <div class="profile-info">
+          <h2 id="name"></h2>
+          <a id="username" href="" target="_blank"></a>
+          <p id="bio"></p>
+          <span id="joined-date"></span>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat-box">
+          <span>Repos</span>
+          <strong id="repos-count">0</strong>
+        </div>
+        <div class="stat-box">
+          <span>Followers</span>
+          <strong id="followers-count">0</strong>
+        </div>
+        <div class="stat-box">
+          <span>Following</span>
+          <strong id="following-count">0</strong>
+        </div>
+      </div>
+
+      <div class="repos-section">
+        <h3>Latest Public Repositories</h3>
+        <div id="repos-list" class="repos-list"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
